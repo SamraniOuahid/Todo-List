@@ -15,6 +15,7 @@ export default function GButton() {
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
+        marginTop:'30px',
         '& > *': {
           m: 1,
         },

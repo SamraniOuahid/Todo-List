@@ -7,14 +7,16 @@ import CardContent from '@mui/material/CardContent';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
 import Stack from '@mui/material/Stack';
+import { Container } from "@mui/material";
+
 
 
 
 export default function Cards({task}) {
   return (
     
-      
-    <Card sx={{ minWidth: 275, margin: 4 }} dir="rtl" >
+   
+    <Card className="todo" sx={{ minWidth: 275, margin: 4 }} dir="rtl" isDone={false} minWidt="275" >
       <CardContent>
         <Stack direction="row"
          justifyContent="space-between"
@@ -40,7 +42,7 @@ export default function Cards({task}) {
       </CardContent>
       
     </Card>
-    
+     
    
 
   );

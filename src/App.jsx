@@ -4,6 +4,8 @@ import Cards from './components/Cards';
 import TaskFields from './components/TaskFields';
 import { TaskProvider, TaskContext } from './TaskContext';
 import TodoList from './components/TodoList';
+import { Container, Divider, Typography } from '@mui/material';
+import "./App.css"
 
  
 const App = () => {
@@ -12,15 +14,21 @@ const App = () => {
   
 
   return (
-    <>
-    <TaskProvider>
-      <h1 style={{ textAlign:"center", backgroundColor:"white", color:"" }}> مهامي</h1>
-      <GButton/>
+    
+    <Container style={{
+      display: "flex",
+      justifyContent: "center",
+      alignItems:"center",
+      flexDirection:"column",
+      height:"100vh",
+
+    }}>
+      
       
       <TodoList/>
-      <TaskFields />
-    </TaskProvider>
-    </>
+     
+    </Container>
+    
   )
 }
 
